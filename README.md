@@ -1,7 +1,18 @@
 # Every Drop Is War
 
 A Fabric mod for **Minecraft 1.21.11**. Every mob you kill drops a weapon instead of its usual loot,
-and the world gets more dangerous the longer the killing goes on.
+and the world gets more dangerous the longer the killing goes on. This is inspired by YouTuber Bionic's 
+YouTube video Minecraft: But Every Drop is WAR!. You should like and subscribe to his channel:
+https://www.youtube.com/@Bionic
+Minecraft: But Every Drop is WAR.
+https://www.youtube.com/watch?v=EZN0MEqjUzU
+
+This software is developed under the GNU Public License:
+
+"Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.”
+“The GNU General Public License is a free, copyleft license for software and other kinds of works. The licenses for most software are designed to take away your freedom to share and change the works. By contrast, the GNU General Public License is intended to guarantee your freedom to share and change all versions of a program—to make sure it remains free software for all its users.”
+“You must make sure that they, too, receive or can get the source code. And you must show them these terms so they know their rights.”
+“For the developers' and authors' protection, the GPL clearly explains that there is no warranty for this free software. For both users' and authors' sake, the GPL requires that modified versions be marked as changed, so that their problems will not be attributed erroneously to authors of previous versions.”
 
 ## What it does
 
