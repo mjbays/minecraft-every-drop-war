@@ -1,0 +1,6 @@
+accessWidener v2 named
+
+# Vehicles are drawn with vanilla block-display passengers; these setters are private.
+accessible method net/minecraft/entity/decoration/DisplayEntity$BlockDisplayEntity setBlockState (Lnet/minecraft/block/BlockState;)V
+accessible method net/minecraft/entity/decoration/DisplayEntity setTransformation (Lnet/minecraft/util/math/AffineTransformation;)V
+accessible method net/minecraft/entity/decoration/DisplayEntity setTeleportDuration (I)V

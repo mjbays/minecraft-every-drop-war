@@ -32,6 +32,14 @@ public class WarConfig {
 	/** Extra weapon rolls beyond the guaranteed one, granted by luck/war level. */
 	public int maxBonusDrops = 2;
 
+	// --- Block drops ---------------------------------------------------------
+
+	/** Breaking any block also drops something for the war effort. */
+	public boolean blockDropsEnabled = true;
+
+	/** Chance (0-1) a broken block yields a drop. 1.0 = every single block, as the meme demands. */
+	public double blockDropChance = 1.0D;
+
 	// --- Vanilla loot --------------------------------------------------------
 
 	/** Wipe the vanilla loot table of hostile mobs — their drop IS the weapon. */

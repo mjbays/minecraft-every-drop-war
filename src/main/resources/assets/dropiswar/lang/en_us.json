@@ -10,6 +10,19 @@
 	"item.dropiswar.siege_maul": "Siege Maul",
 	"item.dropiswar.oblivion_blade": "Oblivion Blade",
 
+	"item.dropiswar.cartridge": "Cartridge",
+	"item.dropiswar.service_pistol": "Service Pistol",
+	"item.dropiswar.trench_smg": "Trench SMG",
+	"item.dropiswar.war_shotgun": "War Shotgun",
+	"item.dropiswar.marksman_rifle": "Marksman Rifle",
+	"item.dropiswar.field_medkit": "Field Med Kit",
+	"item.dropiswar.surgeon_kit": "Surgeon's Kit",
+	"item.dropiswar.battle_tank": "Battle Tank",
+	"item.dropiswar.war_blimp": "War Blimp",
+
+	"entity.dropiswar.battle_tank": "Battle Tank",
+	"entity.dropiswar.war_blimp": "War Blimp",
+
 	"dropiswar.spoils": "%s's %s",
 	"dropiswar.escalation": "The war escalates. War Level %s.",
 	"dropiswar.command.report": "War Level %s — %s confirmed kills.",

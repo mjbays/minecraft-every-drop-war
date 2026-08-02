@@ -1,7 +1,9 @@
 package com.dropiswar;
 
+import com.dropiswar.entity.WarEntities;
 import com.dropiswar.item.WarItems;
 import com.dropiswar.war.WarArmory;
+import com.dropiswar.war.WarBlockDrops;
 import com.dropiswar.war.WarCommand;
 import com.dropiswar.war.WarDropHandler;
 import com.dropiswar.war.WarLootReplacement;
@@ -23,7 +25,9 @@ public class EveryDropIsWar implements ModInitializer {
 	public void onInitialize() {
 		WarConfig.load();
 		WarItems.register();
+		WarEntities.register();
 		WarState.register();
+		WarBlockDrops.register();
 		WarLootReplacement.register();
 		WarDropHandler.register();
 		WarArmory.register();

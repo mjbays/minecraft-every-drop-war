@@ -144,6 +144,17 @@ public final class WarArsenal {
 		return stack;
 	}
 
+	/** A weapon with no fallen owner — for the ground itself giving up arms. */
+	public static ItemStack forgeGeneric(ServerWorld world, MobTier tier, int power) {
+		Random random = world.getRandom();
+		List<Weapon> pool = POOLS.get(tier);
+		Weapon weapon = pool.get(random.nextInt(pool.size()));
+
+		ItemStack stack = new ItemStack(weapon.item());
+		enchant(world, stack, weapon.family(), power, random);
+		return stack;
+	}
+
 	/**
 	 * A weapon suitable for a living mob to carry, deliberately plainer than what it drops.
 	 * Rerolls ranged weapons — a zombie handed a bow just stands there holding it.

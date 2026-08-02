@@ -26,6 +26,10 @@ public final class WarDropHandler {
 		if (!(entity.getEntityWorld() instanceof ServerWorld world) || !(entity instanceof MobEntity)) {
 			return;
 		}
+		// War machines drop their wreckage instead.
+		if (entity instanceof com.dropiswar.entity.WarVehicleEntity) {
+			return;
+		}
 
 		WarConfig config = WarConfig.get();
 		WarState.recordKill();
@@ -68,6 +72,13 @@ public final class WarDropHandler {
 
 		for (int i = 0; i < count; i++) {
 			entity.dropStack(world, WarArsenal.forge(world, entity, tier, power, true));
+		}
+
+		// Modern hardware rides along: ammunition, firearms, medicine — and from the
+		// worst things in the world, an armor division.
+		double modernChance = tier == MobTier.APOCALYPSE ? 1.0D : 0.2D + warLevel * 0.02D;
+		if (world.getRandom().nextDouble() < modernChance) {
+			entity.dropStack(world, ModernArsenal.rollMobBonus(world.getRandom(), tier, warLevel));
 		}
 	}
 

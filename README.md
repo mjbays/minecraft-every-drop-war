@@ -3,6 +3,24 @@
 A Fabric mod for **Minecraft 1.21.11**. Every mob you kill drops a weapon instead of its usual loot,
 and the world gets more dangerous the longer the killing goes on.
 
+> **This is the `modern-warfare` branch (v2.0.0).** Everything below, plus:
+>
+> - **Every block you break drops something for the war** — mostly cartridges, regularly
+>   guns/med kits/melee weapons, and (rarely) a Battle Tank or War Blimp. Config: `blockDropsEnabled`,
+>   `blockDropChance`.
+> - **Four firearms** — Service Pistol, Trench SMG, War Shotgun, Marksman Rifle. All fire
+>   arrow-based bullets and consume one **Cartridge** per shot (creative mode exempt).
+> - **Field Med Kit / Surgeon's Kit** — instant heal + regeneration on a cooldown; the Surgeon's Kit
+>   also cures poison/wither/fire and grants absorption.
+> - **Battle Tank** — a drivable vehicle item. Right-click the ground to deploy, right-click the tank
+>   to climb in, steer with the camera + WASD. Its turret automatically shells hostile mobs in range.
+> - **War Blimp** — a flying vehicle. Aim with the camera; press forward to climb/dive along your
+>   look pitch. Drops lit TNT on any hostile mob passing underneath.
+> - Mobs now also drop modern hardware on top of their melee weapon; the Warden/Wither/Dragon
+>   drop a vehicle.
+>
+> The original (melee-only) version lives on the `master` branch as v1.0.0.
+
 ## What it does
 
 **Every death arms somebody.** Kill anything and it drops a weapon. What you get depends on how
