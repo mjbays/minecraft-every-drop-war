@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "dropiswar",
+	"version": "${version}",
+	"name": "Every Drop Is War",
+	"description": "Every mob you kill drops a weapon. The world escalates with every death — the longer the war runs, the deadlier the arsenal on both sides.",
+	"authors": [
+		"mjb22"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/dropiswar/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.dropiswar.EveryDropIsWar"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

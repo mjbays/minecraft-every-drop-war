@@ -1,0 +1,18 @@
+{
+	"itemGroup.dropiswar.war": "Every Drop Is War",
+
+	"item.dropiswar.rusted_shiv": "Rusted Shiv",
+	"item.dropiswar.bone_cleaver": "Bone Cleaver",
+	"item.dropiswar.fang_dagger": "Fang Dagger",
+	"item.dropiswar.fuse_blade": "Fuse Blade",
+	"item.dropiswar.ender_edge": "Ender Edge",
+	"item.dropiswar.blaze_lance": "Blaze Lance",
+	"item.dropiswar.siege_maul": "Siege Maul",
+	"item.dropiswar.oblivion_blade": "Oblivion Blade",
+
+	"dropiswar.spoils": "%s's %s",
+	"dropiswar.escalation": "The war escalates. War Level %s.",
+	"dropiswar.command.report": "War Level %s — %s confirmed kills.",
+	"dropiswar.command.next": "%s kills until the next escalation.",
+	"dropiswar.command.set": "War Level forced to %s."
+}

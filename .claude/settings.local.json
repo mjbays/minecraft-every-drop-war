@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Read(//c/Program Files/**)",
+      "Bash(gradle -version)",
+      "Bash(python gen_assets.py)",
+      "Bash(curl -sL -o gradle9.zip \"https://services.gradle.org/distributions/gradle-9.6.1-bin.zip\" --max-time 480)",
+      "Bash(unzip -q -o gradle9.zip)",
+      "Bash(find /c/Users/mjb22/.gradle/caches/fabric-loom -name \"*.jar\" 2>/dev/null | grep -iv sources | grep -i -E \"minecraft|intermediary|named\" | head -20)",
+      "Read(//tmp/**)",
+      "Bash(export JAVA_HOME=\"/c/Users/mjb22/AppData/Local/Packages/Microsoft.4297127D64EC6_8wekyb3d8bbwe/LocalCache/Local/runtime/java-runtime-delta/windows-x64/java-runtime-delta\")",
+      "Bash(cd \"/c/Users/mjb22/OneDrive/Documents/Code/Minecraft war mod\")",
+      "Bash(./gradlew build *)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(grep -v \"^ at \" /tmp/b4.log)",
+      "Bash(unzip -l build/libs/every-drop-is-war-1.0.0.jar)",
+      "Bash(python preview.py)",
+      "Bash(./gradlew --stop)"
+    ]
+  }
+}
