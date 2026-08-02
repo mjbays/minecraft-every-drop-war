@@ -60,22 +60,33 @@ public class BattleTankEntity extends WarVehicleEntity implements RangedAttackMo
 
 	@Override
 	public void shootAt(LivingEntity target, float pullProgress) {
+		Vec3d muzzle = this.getEntityPos().add(0.0D, 1.3D, 0.0D);
+		fireCannon(new Vec3d(
+				target.getX() - muzzle.x,
+				target.getBodyY(0.5D) - muzzle.y,
+				target.getZ() - muzzle.z));
+	}
+
+	/** Fires the main gun along the given direction. Used by the turret AI and the driver. */
+	public void fireCannon(Vec3d direction) {
 		if (!(this.getEntityWorld() instanceof ServerWorld world)) {
 			return;
 		}
 
+		Vec3d aim = direction.normalize();
 		Vec3d muzzle = this.getEntityPos().add(0.0D, 1.3D, 0.0D);
-		Vec3d aim = new Vec3d(
-				target.getX() - muzzle.x,
-				target.getBodyY(0.5D) - muzzle.y,
-				target.getZ() - muzzle.z);
 
-		FireballEntity shell = new FireballEntity(world, this, aim.normalize(), 1);
-		shell.setPosition(muzzle.add(aim.normalize().multiply(1.6D)));
+		FireballEntity shell = new FireballEntity(world, this, aim, 1);
+		shell.setPosition(muzzle.add(aim.multiply(1.6D)));
 		world.spawnEntity(shell);
 
 		world.playSound(null, this.getBlockPos(), SoundEvents.ENTITY_GENERIC_EXPLODE.value(),
 				SoundCategory.NEUTRAL, 2.0F, 1.4F);
+	}
+
+	@Override
+	protected net.minecraft.text.Text mountHint() {
+		return net.minecraft.text.Text.translatable("dropiswar.tank.hint");
 	}
 
 	@Override

@@ -118,8 +118,17 @@ public abstract class WarVehicleEntity extends MobEntity {
 		}
 		if (!this.getEntityWorld().isClient()) {
 			player.startRiding(this);
+			net.minecraft.text.Text hint = mountHint();
+			if (hint != null) {
+				player.sendMessage(hint, true);
+			}
 		}
 		return ActionResult.SUCCESS;
+	}
+
+	/** Optional actionbar hint shown when a driver climbs in. */
+	protected net.minecraft.text.Text mountHint() {
+		return null;
 	}
 
 	@Override
@@ -132,7 +141,21 @@ public abstract class WarVehicleEntity extends MobEntity {
 
 	@Override
 	protected Vec3d getControlledMovementInput(PlayerEntity controllingPlayer, Vec3d movementInput) {
-		return new Vec3d(controllingPlayer.sidewaysSpeed * 0.3F, 0.0D, controllingPlayer.forwardSpeed);
+		float forward = controllingPlayer.forwardSpeed;
+		if (forward < 0.0F) {
+			forward *= 0.4F; // war machines reverse grudgingly
+		}
+		return new Vec3d(controllingPlayer.sidewaysSpeed * 0.3F, 0.0D, forward);
+	}
+
+	/**
+	 * The default implementation reads the mob's internal {@code movementSpeed} field, which only
+	 * AI move-control ever sets — and vehicles have no movement AI, so rider control gets speed 0.
+	 * Horses and camels override this to read the attribute; so must we.
+	 */
+	@Override
+	protected float getSaddledSpeed(PlayerEntity controllingPlayer) {
+		return (float) this.getAttributeValue(net.minecraft.entity.attribute.EntityAttributes.MOVEMENT_SPEED);
 	}
 
 	@Override

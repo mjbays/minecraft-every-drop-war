@@ -24,6 +24,7 @@
 	"entity.dropiswar.war_blimp": "War Blimp",
 
 	"dropiswar.spoils": "%s's %s",
+	"dropiswar.tank.hint": "Right-click with a Cartridge to fire the cannon",
 	"dropiswar.escalation": "The war escalates. War Level %s.",
 	"dropiswar.command.report": "War Level %s — %s confirmed kills.",
 	"dropiswar.command.next": "%s kills until the next escalation.",

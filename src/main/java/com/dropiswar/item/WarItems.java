@@ -93,8 +93,9 @@ public final class WarItems {
 	// --- Modern warfare ------------------------------------------------------
 
 	public static final Item CARTRIDGE = register("cartridge",
-			Item::new,
-			new Item.Settings().maxCount(64));
+			CartridgeItem::new,
+			new Item.Settings().maxCount(64)
+					.component(DataComponentTypes.LORE, lore("Feeds the guns. From a tank seat, fires the cannon.")));
 
 	public static final Item SERVICE_PISTOL = register("service_pistol",
 			settings -> new GunItem(settings,
