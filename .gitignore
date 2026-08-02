@@ -16,5 +16,8 @@ classes/
 run/
 remappedSrc/
 
+# claude code transient runtime state
+.claude/*.lock
+
 # macos
 .DS_Store
